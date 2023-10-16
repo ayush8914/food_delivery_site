@@ -4,7 +4,7 @@
   "description": "food delivery site",
   "main": "index.js",
   "scripts": {
-    "start": "node index.js"
+    "start": "node init && node index.js"
   },
   "author": "ayush gevariya",
   "license": "ISC",
